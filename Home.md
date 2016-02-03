@@ -1,12 +1,12 @@
 # Welcome to Livy
 
-Livy is an open source REST interface for interacting with Spark from anywhere. It supports executing snippets of code or programs in a Spark context that runs locally or in YARN.
-
-* Interactive Scala, Python and R shells
-* Batch submissions in Scala, Java, Python
-* Multi users can share the same server (impersonation support)
-* Can be used for submitting jobs from anywhere with REST
-* Does not require any code change to your programs
+Livy is a Service that enables easy interaction with a Spark cluster over a REST interface. It enables easy submission of Spark jobs or snippets of Spark code, synchronous or asynchronous result retrieval, as well as Spark Context management, all via a simple REST interface or a RPC client library. Livy also simplifies the interaction between Spark from application servers, thus enabling the use of Spark for interactive web/mobile applications. Additional features include:
+ 
+* Have long running Spark Contexts that can be used for multiple Spark jobs, by multiple clients
+* Share cached RDDs or Dataframes across multiple jobs and clients
+* Multiple Spark Contexts can be managed simultaneously, and the Spark Contexts run on the cluster (YARN/Mesos) instead of the Livy Server, for good fault tolerance and concurrency
+* Jobs can be submitted as precompiled jars, snippets of code or via java/scala client API
+* Ensure security via secure authenticated communication
 * Apache-licensed, 100% open source.
 
 ## More about Livy
