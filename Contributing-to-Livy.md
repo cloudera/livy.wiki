@@ -1,6 +1,6 @@
 Thanks for your interest in Livy!
 
-Livy is an Apache-licensed open-source Apache Spark Job Server. This document contains some guidelines for contributing to Livy.
+Livy is an Apache-licensed open-source [Apache Spark](http://spark.apache.org/) Job server. This document contains some guidelines for contributing to Livy.
 
 ## How do I contribute code?
 
