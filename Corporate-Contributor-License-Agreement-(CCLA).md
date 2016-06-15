@@ -146,6 +146,4 @@ Schedule A
 
 
 Schedule B
-
-   [Identification of optional concurrent software grant.  Would be
-    left blank or omitted if there is no concurrent software grant.]
+All contributions to the Cloudera Livy project which currently resides in https://github.com/cloudera/livy/ or in a future location.
