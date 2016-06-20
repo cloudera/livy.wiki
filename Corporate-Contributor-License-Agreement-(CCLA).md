@@ -147,4 +147,4 @@ Schedule A
 
 Schedule B
 
-All contributions to the Cloudera Livy project which currently resides in https://github.com/cloudera/livy/ or in a future location.
+All contributions to the Cloudera Livy project which currently resides in https://github.com/cloudera/livy/ or in a future location as identified by Cloudera.
